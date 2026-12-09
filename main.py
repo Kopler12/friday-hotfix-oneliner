@@ -6,6 +6,7 @@ Stdlib only. Writes exactly one line to /output/entry.txt.
 
 import os
 
+# A hotfix line lands hardest when it names the deploy itself as the bug, not the code.
 ENTRY = "hotfix: revert the Friday 5 PM deploy before it eats the weekend"
 
 
